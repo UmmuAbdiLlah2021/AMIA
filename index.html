@@ -165,6 +165,11 @@ nav a:not(.btn):hover{background-size:100% 2px}
 @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 @keyframes float{50%{transform:translateY(-10px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.res .card a{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:10px;align-self:stretch;padding:12px 22px;border:2px solid var(--brown);border-radius:40px;background:#fff;color:var(--brown);font-size:.9rem;font-weight:600;text-decoration:none;transition:background .25s,color .25s,box-shadow .25s}
+.res .card a svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.res .card a:hover,.res .card a:focus-visible{background:var(--brown);color:#fff;box-shadow:0 10px 20px rgba(90,49,36,.22)}
+.res .card a:hover svg{transform:translateX(5px)}
+.res .card:hover a{border-color:var(--brown)}
 </style>
 </head>
 <body id="home">
@@ -261,11 +266,11 @@ nav a:not(.btn):hover{background-size:100% 2px}
   <h2>Additional Resources</h2>
   <p class="lead">Care and learning beyond the classroom.</p>
   <div class="res">
-   <article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-11a4 4 0 0 1 8-2 4 4 0 0 1 8 2c0 6-8 11-8 11z"/></svg></span><h3>Marital Counselling and Advice</h3><p>Guidance for Muslim women on fostering love in the Islamic home, managing polygamy and preventing divorce.</p><a href="#enrol" data-course="Marital Counselling and Advice">Make an enquiry →</a></article>
-   <article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></span><h3>Divorcees Support</h3><p>Helpful advice for Muslim divorcees facing the challenges of being single again and opening up to new opportunities for love and happiness.</p><a href="#enrol" data-course="Divorcees Support">Make an enquiry →</a></article>
-   <article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg></span><h3>Islamic Sex Education</h3><p>Equips mothers to give their wards proper sex education, curb indecency and help protect them from abuse.</p><a href="#enrol" data-course="Islamic Sex Education">Make an enquiry →</a></article>
-   <article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5c4-1 7 0 9 2 2-2 5-3 9-2v14c-4-1-7 0-9 2-2-2-5-3-9-2zM12 7v14"/></svg></span><h3>Educational Resources</h3><p>Books for learning Arabic, recognising and writing the alphabet, good morals and Islamic teachings.</p><a href="#enrol" data-course="Educational Resources">Make an enquiry →</a></article>
-   <article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M10 8l5 2-5 2zM8 20h8M12 16v4"/></svg></span><h3>Free Monthly Webinars</h3><p>Open discussions on topics affecting Muslim women, especially their Deen and home.</p><a href="#enrol" data-course="Free Monthly Webinars">Make an enquiry →</a></article>
+   <article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-11a4 4 0 0 1 8-2 4 4 0 0 1 8 2c0 6-8 11-8 11z"/></svg></span><h3>Marital Counselling and Advice</h3><p>Guidance for Muslim women on fostering love in the Islamic home, managing polygamy and preventing divorce.</p><a href="#enrol" data-course="Marital Counselling and Advice">Make an enquiry<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>
+   <article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></span><h3>Divorcees Support</h3><p>Helpful advice for Muslim divorcees facing the challenges of being single again and opening up to new opportunities for love and happiness.</p><a href="#enrol" data-course="Divorcees Support">Make an enquiry<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>
+   <article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg></span><h3>Islamic Sex Education</h3><p>Equips mothers to give their wards proper sex education, curb indecency and help protect them from abuse.</p><a href="#enrol" data-course="Islamic Sex Education">Make an enquiry<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>
+   <article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5c4-1 7 0 9 2 2-2 5-3 9-2v14c-4-1-7 0-9 2-2-2-5-3-9-2zM12 7v14"/></svg></span><h3>Educational Resources</h3><p>Books for learning Arabic, recognising and writing the alphabet, good morals and Islamic teachings.</p><a href="#enrol" data-course="Educational Resources">Make an enquiry<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>
+   <article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M10 8l5 2-5 2zM8 20h8M12 16v4"/></svg></span><h3>Free Monthly Webinars</h3><p>Open discussions on topics affecting Muslim women, especially their Deen and home.</p><a href="#enrol" data-course="Free Monthly Webinars">Make an enquiry<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>
   </div>
  </div>
 </section>
